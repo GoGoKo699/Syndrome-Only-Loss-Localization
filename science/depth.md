@@ -164,7 +164,7 @@ It follows that an exact classical simulation of **all** permitted histories is 
 
 - At a present candidate every incident check has ideal sign plus. Other unaffected checks also give plus.
 - At a lost candidate maintain the last measured type (X or Z) and its sign. On the first measurement, or a change of type, take a fresh fair sign. On remeasurement of the same type retain the cached sign.
-- Sign refreshes at distinct lost candidates are independent; measurements elsewhere do not act on this gauge qubit. Apply independent classical report flips at the end if $`p>0`$.
+- Sign refreshes at distinct lost candidates are independent; measurements elsewhere do not act on this gauge qubit. Apply independent classical report flips at the end if $`p\gt0`$.
 
 Admissible simultaneous projective measurements can be sequentialized within a commuting group without changing their probability law. These rules simulate the algorithm online with its own choices conditioned on the simulated record and its internal randomness. In particular adaptivity does not invalidate the reduction.
 
