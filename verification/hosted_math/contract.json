@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "expressions": [
+    {
+      "path": "README.md",
+      "index": 6,
+      "source_sha256": "f4036d45373437e73f0681c645a7596547921cd92714da794a169199462e22df",
+      "required_text": [
+        "\u0398",
+        "t+1",
+        "\u03b4",
+        "D(p)"
+      ]
+    },
+    {
+      "path": "science/depth.md",
+      "index": 12,
+      "source_sha256": "533fdf7e1a1c32624ef5bc9d0d87779602f589f61ba8fa2e6f04ea234f54f40b",
+      "required_text": [
+        "\u0398",
+        "t+1",
+        "\u03b4",
+        "D(p)"
+      ]
+    },
+    {
+      "path": "science/invariant.md",
+      "index": 66,
+      "source_sha256": "ead720d35a67a7ea85d693a0fd16a7a0fdfd993242c52766fbe80cb277a995d3",
+      "required_text": [
+        "P",
+        "s",
+        "A"
+      ]
+    },
+    {
+      "path": "science/invariant.md",
+      "index": 150,
+      "source_sha256": "6b6370a8e91865fff7a9cfd7e08611a7e4722d01b3e2e5efa3a41b445b9a6116",
+      "required_text": [
+        "Z",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "path": "science/invariant.md",
+      "index": 156,
+      "source_sha256": "6b6370a8e91865fff7a9cfd7e08611a7e4722d01b3e2e5efa3a41b445b9a6116",
+      "required_text": [
+        "Z",
+        "0",
+        "1"
+      ]
+    }
+  ]
+}
