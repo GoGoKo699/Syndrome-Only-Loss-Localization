@@ -1,0 +1,27 @@
+# Syndrome-Only Loss Localization
+
+Static, unheralded losses; positive pure CSS original checks; ideal punctured
+projective measurements with independent classical report error.
+
+## Authoritative reading routes
+- Principal results: README.md and science/README.md.
+- Model, assumptions, active pair probe, exact statements: science/model.md.
+- Adaptive transcript invariant, collision and logical preservation:
+  science/invariant.md.
+- Toric and rotated geometry, parity inversion, exact examples:
+  science/geometry.md.
+- Optimal depth, report-noise crossover, adaptive-oracle converse,
+  and gate-meter resource account: science/depth.md.
+- Educational anchor: Barbara M. Terhal, Quantum Error Correction for
+  Quantum Memories (2015), learning/anchor.md.
+- Source-to-project bridge, learning/bridge.md; 14 prerequisites and
+  16 innovation milestones, learning/milestones.md; navigation learning/README.md.
+- Attribution and comparison: references/RELATED_WORK.md; references/references.bib.
+- Finite checks and commands: verification/README.md.
+
+Retain the positive pure CSS and correctability conditions on the invariant.
+The loss is static; backaction is ideal, and noise flips classical reports only.
+The sharp depth theorem is toric, not planar. The upper bound localizes all
+sparse masks; logical recovery requires the true mask to be correctable.
+The finite checks complement general proofs, not a circuit-level
+fault-tolerance threshold or an empirical device-fidelity comparison.

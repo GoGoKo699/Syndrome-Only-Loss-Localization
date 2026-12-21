@@ -1,0 +1,29 @@
+--- geometry.py ---
+d=3: toric 36 and rotated 8 graph edges; rank and BFS checked; isolated candidates=1
+d=4: toric 64 and rotated 18 graph edges; rank and BFS checked; isolated candidates=1; equal-vertex collision checked
+d=5: toric 100 and rotated 32 graph edges; rank and BFS checked; isolated candidates=1; equal-vertex collision checked
+d=6: toric 144 and rotated 50 graph edges; rank and BFS checked; isolated candidates=4; equal-vertex collision checked
+d=7: toric 196 and rotated 72 graph edges; rank and BFS checked; isolated candidates=4; equal-vertex collision checked
+d=8: toric 256 and rotated 98 graph edges; rank and BFS checked; isolated candidates=4; equal-vertex collision checked
+d=9: toric 324 and rotated 128 graph edges; rank and BFS checked; isolated candidates=9; equal-vertex collision checked
+d=10: toric 400 and rotated 162 graph edges; rank and BFS checked; isolated candidates=9; equal-vertex collision checked
+d=11: toric 484 and rotated 200 graph edges; rank and BFS checked; isolated candidates=9; equal-vertex collision checked
+d=12: toric 576 and rotated 242 graph edges; rank and BFS checked; isolated candidates=16; equal-vertex collision checked
+d=13: toric 676 and rotated 288 graph edges; rank and BFS checked; isolated candidates=16; equal-vertex collision checked
+d=14: toric 784 and rotated 338 graph edges; rank and BFS checked; isolated candidates=16; equal-vertex collision checked
+Shor: GF(2) correctability and unequal-mask/equal-signature collision checked.
+--- seam_classifier.py ---
+Toric seam potentials: explicit primal/dual winding and single seam-edge tests; 6875 reproducibly sampled masks (25 per weight), d=3..7, agree with binary erasure criterion.
+--- shor_exact.py ---
+Shor: 46 correctable masks x 256 canonical words = 11776 full logical-compression checks.
+Shor equal-signature pair: exact direct vs abstract-gauge branch tests at depths 1..4 = [16, 160, 1536, 14400]; each tested for both masks and both logical basis inputs.
+Shor singleton ABA: exact mismatch probabilities 1/2 and 0 for distinct signatures checked.
+--- isolated_gauge.py ---
+d=3: all 2 isolated-site masks; 512 exact ideal-conditionals vs gauge oracle on fixed-seed report-adaptive paths.
+d=6: all 16 isolated-site masks; 4096 exact ideal-conditionals vs gauge oracle on fixed-seed report-adaptive paths.
+--- readout_bounds.py ---
+BSC stronger-oracle simulation: exact full 6-report distributions, 4 hidden masks x 4 flip rates, adaptive schedule with first/switch/repeat measurements.
+Noiseless independent-coin oracle: exact MAP success formula for s,m=1..3.
+Exact pair mismatch: commute -> 2p(1-p); anticommute -> 1/2, at 4 rational flip rates.
+Finite numeric diagnostics: D(1/4 || 2p(1-p))/D(p) on low-p grid in [0.05765,0.24894]; D(p)/(1-2p)^2 on high-p grid in [2.00000,3.66292]; majority/Chernoff endpoint checks passed.
+All finite verification checks passed.
